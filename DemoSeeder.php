@@ -30,6 +30,8 @@ class DemoSeeder extends Seeder
 			grants_full_photo_access: false,
 			grants_download: false,
 			grants_upload: false,
+			grants_highlight: false,
+			grants_cull: false,
 			is_password_required: false,
 		);
 		/** @var Album $tulip_album */
@@ -46,6 +48,8 @@ class DemoSeeder extends Seeder
 			grants_full_photo_access: true,
 			grants_download: true,
 			grants_upload: false,
+			grants_highlight: false,
+			grants_cull: false,
 			is_password_required: false,
 		);
 		/** @var Album $cat_album */
